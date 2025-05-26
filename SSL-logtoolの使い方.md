@@ -50,6 +50,11 @@ protobufのバージョンに注意して下さい！
 >* `sudo apt install qt4-*`
 >* `make`
 ***
+>### ここで`Qt 4`　を入れてくださいと言われた人へ
+Qt5のインストール
+>* `sudo apt install qt5-*`
+>* `make`
+***
 
 
 ## 3.SSL-visionの準備
